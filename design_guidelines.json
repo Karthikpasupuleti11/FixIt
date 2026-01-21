@@ -1,0 +1,137 @@
+{
+  "brand_identity": {
+    "name": "FIXIT.AI",
+    "tagline": "Point. Scan. Fix.",
+    "archetype": "The Industrial Futurist",
+    "vibe": "Precision, Safety, High-Tech, Trustworthy",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Barlow Condensed, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "All section titles, hero text, and warning headers. Use uppercase for top-level headers.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "General content, instructions, and descriptions."
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "weights": ["400"],
+      "usage": "Confidence scores, technical specs, device IDs, and scanning data."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#121212",
+      "surface_highlight": "#1E1E1E",
+      "border": "#333333",
+      "primary": "#FF5F1F",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#00F0FF",
+      "secondary_foreground": "#000000",
+      "warning": "#FACC15",
+      "destructive": "#FF3B30",
+      "success": "#00E055",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#A1A1AA",
+      "text_muted": "#52525B"
+    },
+    "usage_rules": {
+      "primary": "Use Safety Orange (#FF5F1F) for primary actions (Record, Start Repair) and active states.",
+      "secondary": "Use Cyan (#00F0FF) for AI intelligence moments (Scanning, Analysis, Confidence).",
+      "warning": "Use Hazard Yellow (#FACC15) for safety gates and caution alerts.",
+      "background": "Deep matte black. Avoid pure black (#000) if possible, stick to #050505 for depth."
+    }
+  },
+  "visual_enhancers": {
+    "textures": [
+      "Grid patterns (10% opacity) on backgrounds to simulate blueprints.",
+      "Scanlines (overlay) for the camera/analysis view.",
+      "Hazard stripes (diagonal lines) for safety modal headers."
+    ],
+    "effects": [
+      "Glassmorphism: Use 'backdrop-blur-xl' with 'bg-black/60' and 'border-white/10' for overlays.",
+      "Glow: 'shadow-[0_0_20px_rgba(255,95,31,0.3)]' for primary buttons.",
+      "Tracing Beam: Animated gradient borders for scanning frames."
+    ],
+    "shapes": [
+      "Corner Brackets: Use SVG brackets at corners of containers to simulate a HUD viewfinder.",
+      "Cut Corners: 45-degree cut corners on buttons or cards for a tactical look."
+    ]
+  },
+  "grids_and_layouts": {
+    "marketing": "Mode A (Tetris Grid). Use asymmetry. Hero section should feel like a workbench.",
+    "dashboard": "Mode B (High Density). Tight spacing (gap-4). Panels should look like diagnostic equipment.",
+    "mobile": "Single column, thumb-friendly touch targets (min 44px height). Bottom navigation bar."
+  },
+  "components": {
+    "VideoRecorder": {
+      "path": "/app/frontend/src/components/features/VideoRecorder.js",
+      "style": "Full-screen viewfinder with HUD overlays (grid, crosshair). 'Record' button should look like a physical shutter button."
+    },
+    "AnalysisResult": {
+      "path": "/app/frontend/src/components/features/AnalysisResult.js",
+      "style": "Card-based layout. Left side: Image snapshot. Right side: Scrolling terminal-like text for diagnosis. Confidence meter as a radial gauge."
+    },
+    "RepairWizard": {
+      "path": "/app/frontend/src/components/features/RepairWizard.js",
+      "style": "Step-by-step interface. Top: Progress bar (segmented). Center: Large instructional image/video. Bottom: 'Next/Prev' controls. Safety warnings must be sticky."
+    },
+    "SafetyGate": {
+      "path": "/app/frontend/src/components/features/SafetyGate.js",
+      "style": "Modal with hazard stripes. Requires explicit 'I understand' checkbox interaction before proceeding."
+    }
+  },
+  "motion": {
+    "scanning": "Linear gradient moving top-to-bottom over the video feed (CSS mask or Framer Motion).",
+    "entrance": "Staggered fade-in + slide-up for list items.",
+    "interaction": "Buttons scale down slightly (0.98) on press. Hover states increase brightness."
+  },
+  "accessibility": {
+    "contrast": "Ensure text on Safety Orange is White or Black depending on APCA score (Black usually better on Orange).",
+    "reduced_motion": "Disable scanning animations if prefers-reduced-motion is true.",
+    "screen_readers": "All icons must have aria-labels. Progress bars must use role='progressbar'."
+  },
+  "media": {
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1672659605632-895c18f09563?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjByZXBhaXIlMjB0b29scyUyMGZsYXQlMjBsYXklMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njg5ODcwNzN8MA&ixlib=rb-4.1.0&q=85",
+      "analysis_overlay": "https://images.unsplash.com/photo-1575388902449-6bca946ad549?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwaHVkJTIwaW50ZXJmYWNlJTIwc2Nhbm5pbmclMjBvdmVybGF5fGVufDB8fHx8MTc2ODk4NzA3Nnww&ixlib=rb-4.1.0&q=85",
+      "broken_example": "https://images.unsplash.com/photo-1762329406809-e46415e6974e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxicm9rZW4lMjBlbGVjdHJvbmljcyUyMGNpcmN1aXQlMjBib2FyZCUyMG1hY3JvfGVufDB8fHx8MTc2ODk4NzA3MXww&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": "Use 'lucide-react' for standard UI. Use 'phosphor-icons' (Bold weight) for tools/actions if available, otherwise stick to Lucide."
+  },
+  "3d_libraries": {
+    "primary": "Framer Motion (for 2D scanning effects and layout transitions).",
+    "optional": "React Three Fiber (only if a 3D product visualizer is strictly requested, otherwise avoid for performance on mobile)."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add '@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap');' to index.css.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js to include the custom colors and font families defined above.",
+    "3. OVERRIDE SHADCN: Heavily customize Shadcn components. Remove rounded corners (set radius to 0 or 2px) for a sharper, industrial look.",
+    "4. MOBILE FIRST: Ensure the VideoRecorder component handles mobile camera permissions and aspect ratios correctly.",
+    "5. SAFETY FIRST: The 'SafetyGate' component is critical. It must block the user flow until confirmed.",
+    "6. NO GENERIC AI: Do not use sparkles (✨) for AI. Use technical icons like 'Scan', 'Cpu', 'Activity'."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use 'sonner' for toasts."
+  ]
+}
